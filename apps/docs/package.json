@@ -12,6 +12,6 @@
   "dependencies": {
     "@astrojs/starlight": "^0.43.1",
     "@public-information-symbols/core": "workspace:*",
-    "astro": "^7.4.12"
+    "astro": "^7.4.13"
   }
 }
